@@ -9,16 +9,16 @@ CREATE TABLE Products (
     Description TEXT
 );
 
--- 2. Добавление 5 продуктов
+
 INSERT INTO Products (ID, Name, Price, Description) VALUES 
-(1, 'Apple', 80, 'Сладкие яблоки'),
-(2, 'Banana', 120, 'Спелые бананы'),
+(1, 'Apple', 80, 'Четкие яблоки'),
+(2, 'Banana', 120, 'Слепые бананы'),
 (3, 'Orange', 150, 'Сочные апельсины'),
-(4, 'Milk', 90, 'Цельное молоко'),
-(5, 'Bread', 50, 'Свежий багет');
+(4, 'Milk', 90, 'Целлофановое молоко'),
+(5, 'Bread', 50, 'Гнилой багет');
 
 
-UPDATE Products SET Price = 100, Description = 'Очень сладкие яблоки' WHERE ID = 1;
+UPDATE Products SET Price = 100, Description = 'Супер четкие яблоки' WHERE ID = 1;
 UPDATE Products SET Name = 'Dark Bread', Price = 60 WHERE ID = 5;
 
 
